@@ -1,7 +1,9 @@
 {
   "screenshots": [
     "docs/screenshots/01-settings.png",
-    "docs/screenshots/02-cache.png",
-    "docs/screenshots/03-tray-menu.png"
+    "docs/screenshots/02-tray-settings.png",
+    "docs/screenshots/03-tray-icons.png",
+    "docs/screenshots/04-tray-menu.png",
+    "docs/screenshots/05-cache.png"
   ]
 }

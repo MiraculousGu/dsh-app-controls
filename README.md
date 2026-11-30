@@ -26,11 +26,13 @@ Adds two controls to the DeepSeek Harness (DSH) Web GUI: **quit the local `dsh w
 
 ## Screenshots
 
-| Plugin settings | Cache cleanup |
+| Plugin settings | Tray icon settings |
 | --- | --- |
-| ![Plugin settings](docs/screenshots/01-settings.png) | ![Cache cleanup](docs/screenshots/02-cache.png) |
+| ![Plugin settings](docs/screenshots/01-settings.png) | ![Tray icon settings](docs/screenshots/02-tray-settings.png) |
+| **Tray icon styles** | **KDE tray menu** |
+| ![Tray icon styles](docs/screenshots/03-tray-icons.png) | ![KDE tray menu](docs/screenshots/04-tray-menu.png) |
 
-![KDE tray menu](docs/screenshots/03-tray-menu.png)
+![Cache cleanup](docs/screenshots/05-cache.png)
 
 ## Features
 
@@ -170,11 +172,13 @@ MIT © 2026 Tianrun Gu. See [LICENSE](LICENSE).
 
 ## 截图
 
-| 插件设置 | 缓存清理 |
+| 插件设置 | 托盘图标设置 |
 | --- | --- |
-| ![插件设置](docs/screenshots/01-settings.png) | ![缓存清理](docs/screenshots/02-cache.png) |
+| ![插件设置](docs/screenshots/01-settings.png) | ![托盘图标设置](docs/screenshots/02-tray-settings.png) |
+| **托盘图标样式** | **KDE 托盘菜单** |
+| ![托盘图标样式](docs/screenshots/03-tray-icons.png) | ![KDE 托盘菜单](docs/screenshots/04-tray-menu.png) |
 
-![KDE 托盘菜单](docs/screenshots/03-tray-menu.png)
+![缓存清理](docs/screenshots/05-cache.png)
 
 ## 功能
 
