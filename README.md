@@ -24,6 +24,14 @@ Adds two controls to the DeepSeek Harness (DSH) Web GUI: **quit the local `dsh w
 - **Main interface / Plugins page / other pages**: a floating control at the top-right of the window (just left of the right-sidebar toggle).
 - Only one entry point is shown at a time — the two placements never duplicate each other.
 
+## Screenshots
+
+| Plugin settings | Cache cleanup |
+| --- | --- |
+| ![Plugin settings](docs/screenshots/01-settings.png) | ![Cache cleanup](docs/screenshots/02-cache.png) |
+
+![KDE tray menu](docs/screenshots/03-tray-menu.png)
+
 ## Features
 
 ### Check and update DeepSeek Harness
@@ -159,6 +167,14 @@ MIT © 2026 Tianrun Gu. See [LICENSE](LICENSE).
 - **对话打开时**：对话标题栏右侧的工具区。
 - **主界面 / 插件页等其他页面**：窗口右上角的悬浮控件（位于右侧边栏开关左侧）。
 - 同一时间只显示一处，不会重复出现。
+
+## 截图
+
+| 插件设置 | 缓存清理 |
+| --- | --- |
+| ![插件设置](docs/screenshots/01-settings.png) | ![缓存清理](docs/screenshots/02-cache.png) |
+
+![KDE 托盘菜单](docs/screenshots/03-tray-menu.png)
 
 ## 功能
 
